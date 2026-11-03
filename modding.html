@@ -701,6 +701,7 @@ cargo run --release -p ourcraft_server --bin ourcraft-server -- \
 <tr><td><code>Chat { player, text }</code></td><td>A chat message</td><td>Reply <code>Handled</code> if it was your command.</td></tr>
 <tr><td><code>UseTool { player, tool, origin, direction, secondary }</code></td><td>A player clicks with your tool</td><td>Fire, swing, build... <code>secondary</code> is the right button / tap.</td></tr>
 <tr><td><code>ProjectileHit { entity, owner, hit }</code></td><td>A projectile hit a block or player</td><td>Splash, score, place blocks. Check it's yours!</td></tr>
+<tr><td><code>FishBite { player, rod, water }</code></td><td>A fish bites someone's line</td><td>Give your own catch with <code>give_item</code> and reply <code>Handled</code>. Otherwise the game gives a plain fish. Any item whose name ends in <code>_rod</code> casts a line.</td></tr>
 </tbody></table>
     <p>Every mod receives every event. Mods take turns in alphabetical order. For <code>Chat</code> and
       <code>BlockChange</code>, the first mod to reply <code>Handled</code> or <code>Deny</code>
@@ -741,6 +742,10 @@ cargo run --release -p ourcraft_server --bin ourcraft-server -- \
 <tr><td><code>effect(kind, position, color)</code></td><td>Particles: <code>Splat</code>, <code>Confetti</code>, <code>Poof</code> or <code>Hearts</code>.</td></tr>
 <tr><td><code>sound(name, at)</code></td><td>A built-in sound at a place, or for everyone with <code>None</code>.</td></tr>
 <tr><td><code>hud_line(text) → HudLine</code></td><td>A white HUD line (helper).</td></tr>
+<tr><td><code>give_item(player, name, count) → bool</code></td><td>Put items (or blocks) in a player's inventory. What doesn't fit falls on the ground.</td></tr>
+<tr><td><code>take_item(player, name, count) → u32</code></td><td>Take up to <code>count</code>, from the hand first. Returns how many it took.</td></tr>
+<tr><td><code>count_item(player, name) → u32</code></td><td>How many a player has.</td></tr>
+<tr><td><code>save_data(key, Some(text)) → bool</code>, <code>load_data(key) → Option&lt;String&gt;</code></td><td>Keep text with the world, under a name (<code>None</code> forgets it). Each mod has its own, in <code>mod_data/</code> in the world's folder: up to 256 names, 64 KB each. Works in <code>Init</code> too.</td></tr>
 </tbody></table>
     <h3 id="ref-types">Types</h3>
     <table>
@@ -789,8 +794,9 @@ cargo run --release -p ourcraft_server --bin ourcraft-server -- \
       <li><strong>No outside world:</strong> no files, internet, clock or system random numbers.
         A mod that tries to use them won't load.</li>
       <li><strong>Names:</strong> give everything your mod's prefix (<code>yourmod:thing</code>).
-        Worlds save blocks by name, so you can add and remove mods safely; blocks from a removed
-        mod turn into air.</li>
+        Worlds save blocks by name, so you can add and remove mods safely: blocks and items from a
+        removed or switched-off mod wait as grey and purple stand-ins, and come back when the mod
+        does.</li>
       <li><strong>API version:</strong> mods are built for an API version (now 1). If the game's
         version changes, rebuild your mod.</li>
       <li><strong>Be kind:</strong> Ourcraft is made for kids. Keep mods friendly: cartoon
