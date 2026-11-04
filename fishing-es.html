@@ -158,13 +158,14 @@ footer { padding-block: 2rem; text-align: center; font-family: var(--font-displa
   <div class="grownup">
     <h2>Para un adulto: los preparativos</h2>
     <p>Unos 5 minutos. Después, el niño o la niña puede hacer todo lo demás.</p>
+    <p><b>El juego en español:</b> si el ordenador está en español, Ourcraft ya se abre en español. Si no, cámbialo en <b>Settings → Language</b> (es el primer botón).</p>
     <ol>
       <li><b>Un editor de texto</b> que guarde texto sin formato. <a href="https://code.visualstudio.com">Visual Studio Code</a> es gratis y colorea los paréntesis que van juntos. En Windows sirve el Bloc de notas. En un Mac sirve TextEdit, después de elegir <b>Formato → Convertir en texto normal</b>.</li>
-      <li><b>La carpeta de mods.</b> En Ourcraft, haz clic en <b>Play</b> (Jugar) y luego en el botón <b>Mods</b> que hay junto a un mundo. Esa pantalla te dice dónde está la carpeta (en un Mac, <code>~/Library/Application Support/Ourcraft/mods</code>). Crea ahí un archivo que se llame <b><code>fishing.el</code></b>. El nombre es el mismo durante todo el tutorial.</li>
-      <li><b>Un mundo.</b> Crea un mundo nuevo en modo <b>Creative</b> (Creativo). Su inventario (<b>E</b>) tiene todos los objetos, incluidos la caña de pescar y todo lo que añade el mod. Más adelante, para fabricar y vender, es mejor un mundo en modo <b>Survival</b> (Supervivencia).</li>
-      <li><b>Activa el mod.</b> Haz clic en <b>Mods</b> junto al mundo y pulsa en <b>Fishing</b> hasta que ponga <b>on</b> (activado).</li>
+      <li><b>La carpeta de mods.</b> En Ourcraft, haz clic en <b>Jugar</b> y luego en el botón <b>Mods</b> que hay junto a un mundo. Esa pantalla te dice dónde está la carpeta (en un Mac, <code>~/Library/Application Support/Ourcraft/mods</code>). Crea ahí un archivo que se llame <b><code>fishing.el</code></b>. El nombre es el mismo durante todo el tutorial.</li>
+      <li><b>Un mundo.</b> Crea un mundo nuevo en modo <b>Creativo</b>. Su inventario (<b>E</b>) tiene todos los objetos, incluidos la caña de pescar y todo lo que añade el mod. Más adelante, para fabricar y vender, es mejor un mundo en modo <b>Supervivencia</b>.</li>
+      <li><b>Activa el mod.</b> Haz clic en <b>Mods</b> junto al mundo y pulsa en <b>Fishing</b> hasta que ponga <b>activado</b>.</li>
     </ol>
-    <p><b>Para probar un cambio:</b> guarda el archivo, pulsa <b>Esc → Save and quit to title</b> (guardar y volver al título) y vuelve a darle a <b>Play</b> en el mundo. El juego lee el mod cada vez que se abre un mundo.</p>
+    <p><b>Para probar un cambio:</b> guarda el archivo, pulsa <b>Esc → Guardar y volver al inicio</b> y vuelve a darle a <b>Jugar</b> en el mundo. El juego lee el mod cada vez que se abre un mundo.</p>
   </div>
 </section>
 
@@ -294,7 +295,7 @@ footer { padding-block: 2rem; text-align: center; font-family: var(--font-displa
 (give-item player &quot;fish:coin&quot; 6)      ; da 6 monedas"></div>
   <p>La tienda es una lista, así que es fácil añadirle cosas. Tus monedas salen en la esquina de la pantalla, con <code>set-hud</code>.</p>
   <details class="file"><summary>El archivo entero del paso 7</summary><div class="code" data-src="7-fish-market"></div></details>
-  <div class="try"><h3>Pruébalo</h3><p>En un mundo en modo <b>Survival</b>: pesca peces, cocina algunos, construye un mercado, vende y ahorra para la Caña Dorada.</p></div>
+  <div class="try"><h3>Pruébalo</h3><p>En un mundo en modo <b>Supervivencia</b>: pesca peces, cocina algunos, construye un mercado, vende y ahorra para la Caña Dorada.</p></div>
   <div class="yours"><h3>Hazlo tuyo</h3><p>Vende más cosas en la tienda. Haz que el Pez Arcoíris valga 100 monedas. Construye un puesto más grande.</p></div>
 </section>
 
@@ -321,7 +322,7 @@ footer { padding-block: 2rem; text-align: center; font-family: var(--font-displa
       <tr><td><code>there's already something with that name</code></td><td>Dos objetos con el mismo <code>:name</code>.</td></tr>
       <tr><td><code>Undefined symbol: …</code></td><td>Un nombre mal escrito, o algo que usas antes de su <code>def</code>.</td></tr>
       <tr><td><code>there's no block called …</code></td><td>Los nombres de bloque empiezan por <code>core:</code>, como <code>core:stone</code>.</td></tr>
-      <tr><td>No pasa nada</td><td>¿Está el mod en <b>on</b> (activado) en este mundo? ¿Has guardado y luego has vuelto a darle a Play en el mundo?</td></tr>
+      <tr><td>No pasa nada</td><td>¿Está el mod en <b>activado</b> en este mundo? ¿Has guardado y luego has vuelto a darle a Play en el mundo?</td></tr>
     </tbody>
   </table></div>
 </section>

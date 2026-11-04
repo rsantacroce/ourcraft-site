@@ -158,13 +158,14 @@ footer { padding-block: 2rem; text-align: center; font-family: var(--font-displa
   <div class="grownup">
     <h2>Para um adulto: preparando tudo</h2>
     <p>Leva uns 5 minutos. Depois disso, a criança consegue fazer o resto sozinha.</p>
+    <p><b>O jogo em português:</b> se o computador estiver em português, o Ourcraft já abre em português. Se não, troque em <b>Settings → Language</b> (é o primeiro botão).</p>
     <ol>
       <li><b>Um editor de texto</b> que salve texto simples. O <a href="https://code.visualstudio.com">Visual Studio Code</a> é grátis e colore os parênteses que fazem par. No Windows, o Bloco de Notas serve. No Mac, o TextEdit serve depois de <b>Formatar → Converter em Texto Simples</b>.</li>
-      <li><b>A pasta de mods.</b> No Ourcraft, clique em <b>Play</b> (Jogar) e depois no botão <b>Mods</b> ao lado de um mundo. Essa tela mostra onde fica a pasta (no Mac, <code>~/Library/Application Support/Ourcraft/mods</code>). Crie ali um arquivo chamado <b><code>fishing.el</code></b>. O nome é o mesmo durante todo o tutorial.</li>
-      <li><b>Um mundo.</b> Crie um mundo novo no modo <b>Creative</b> (Criativo). O inventário dele (<b>E</b>) tem todos os itens, inclusive a vara de pescar e tudo o que o mod adiciona. Mais tarde, um mundo <b>Survival</b> (Sobrevivência) é melhor para fabricar e vender coisas.</li>
-      <li><b>Ligue o mod.</b> Clique em <b>Mods</b> ao lado do mundo e clique em <b>Fishing</b> até aparecer <b>on</b> (ligado).</li>
+      <li><b>A pasta de mods.</b> No Ourcraft, clique em <b>Jogar</b> e depois no botão <b>Mods</b> ao lado de um mundo. Essa tela mostra onde fica a pasta (no Mac, <code>~/Library/Application Support/Ourcraft/mods</code>). Crie ali um arquivo chamado <b><code>fishing.el</code></b>. O nome é o mesmo durante todo o tutorial.</li>
+      <li><b>Um mundo.</b> Crie um mundo novo no modo <b>Criativo</b>. O inventário dele (<b>E</b>) tem todos os itens, inclusive a vara de pescar e tudo o que o mod adiciona. Mais tarde, um mundo <b>Sobrevivência</b> é melhor para fabricar e vender coisas.</li>
+      <li><b>Ligue o mod.</b> Clique em <b>Mods</b> ao lado do mundo e clique em <b>Fishing</b> até aparecer <b>ligado</b>.</li>
     </ol>
-    <p><b>Para testar uma mudança:</b> salve o arquivo, aperte <b>Esc → Save and quit to title</b> (salvar e voltar ao título) e depois dê <b>Play</b> no mundo de novo. O jogo lê o mod toda vez que um mundo abre.</p>
+    <p><b>Para testar uma mudança:</b> salve o arquivo, aperte <b>Esc → Salvar e voltar ao início</b> e depois dê <b>Jogar</b> no mundo de novo. O jogo lê o mod toda vez que um mundo abre.</p>
   </div>
 </section>
 
@@ -294,7 +295,7 @@ footer { padding-block: 2rem; text-align: center; font-family: var(--font-displa
 (give-item player &quot;fish:coin&quot; 6)      ; dá 6 moedas"></div>
   <p>A loja é uma lista, então é fácil colocar mais coisas nela. As suas moedas aparecem no canto da tela, com <code>set-hud</code>.</p>
   <details class="file"><summary>O arquivo inteiro do passo 7</summary><div class="code" data-src="7-fish-market"></div></details>
-  <div class="try"><h3>Teste</h3><p>Num mundo <b>Survival</b> (Sobrevivência): pesque, cozinhe alguns peixes, monte um mercado, venda e junte moedas para a Vara Dourada.</p></div>
+  <div class="try"><h3>Teste</h3><p>Num mundo <b>Sobrevivência</b>: pesque, cozinhe alguns peixes, monte um mercado, venda e junte moedas para a Vara Dourada.</p></div>
   <div class="yours"><h3>Deixe do seu jeito</h3><p>Venda mais coisas na loja. Faça o Peixe Arco-Íris valer 100 moedas. Monte uma barraca maior.</p></div>
 </section>
 
@@ -321,7 +322,7 @@ footer { padding-block: 2rem; text-align: center; font-family: var(--font-displa
       <tr><td><code>there's already something with that name</code></td><td>Dois itens com o mesmo <code>:name</code>.</td></tr>
       <tr><td><code>Undefined symbol: …</code></td><td>Um nome escrito errado, ou uma coisa usada antes do seu <code>def</code>.</td></tr>
       <tr><td><code>there's no block called …</code></td><td>Nomes de blocos começam com <code>core:</code>, como <code>core:stone</code>.</td></tr>
-      <tr><td>Não acontece nada</td><td>O mod está <b>on</b> (ligado) neste mundo? Você salvou e depois deu Play no mundo de novo?</td></tr>
+      <tr><td>Não acontece nada</td><td>O mod está <b>ligado</b> neste mundo? Você salvou e depois deu Play no mundo de novo?</td></tr>
     </tbody>
   </table></div>
 </section>
